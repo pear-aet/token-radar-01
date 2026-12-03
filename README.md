@@ -1,6 +1,10 @@
 # Token Radar — pre-token protocols ranked by implied value
 
-A token launch radar for make.fun bounty `token-radar-01`. It reads the sealed
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/pear-aet/token-radar-01/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/pear-aet/token-radar-01/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
+A token launch radar for make.fun bounty [`token-radar-01`](https://make.fun/bounty/token-radar-01). It reads the sealed
 DefiLlama snapshot, scores every pre-token protocol with a transparent model,
 and writes a ranked board, a static dashboard, and a dossier the judge reads.
 
